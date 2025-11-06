@@ -1,4 +1,3 @@
-## 🧩 Historias de Usuario
 
 | Nº | Rol | Historia de Usuario |
 |----|-----|----------------------|
