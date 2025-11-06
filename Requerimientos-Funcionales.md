@@ -9,6 +9,6 @@
 | **6** | **Duración de las citas según el paquete** | La aplicación debe asignar automáticamente la duración de la cita según el servicio seleccionado:<br>• Paquete 1 y 2: 40 minutos.<br>• Paquete 3: 60 minutos.<br>• Vacunas: 20 minutos.<br>• Chequeo de rutina: 20 minutos. |
 | **7** | **Cancelación de citas** | La aplicación debe permitir que  el cliente cancele una cita con mínimo 4 horas de anticipación. |
 | **8** | **Visualización de citas** | La aplicación debe permitir al cliente visualizar el historial de citas pasadas y las próximas citas programadas. |
-| **9** | **Visualización del horario ** | La aplicación debe permitir al cliente consultar el horario completo de las citas agendadas. |
+| **9** | **Visualización del horario**| La aplicación debe permitir al cliente consultar el horario completo de las citas agendadas. |
 | **10** | **Mensajes de confirmación y error** | La aplicación debe mostrar un **mensaje de confirmación** al agendar correctamente una cita y un **mensaje de rechazo** si ocurre algún error o se incumple una condición. Esto incluye el registro de usuario e inicio de sesión. |
 
