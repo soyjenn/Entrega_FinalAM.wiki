@@ -1,6 +1,6 @@
 | Nº | Rol | Historia de Usuario |
 |----|-----|----------------------|
-| 1 | Cliente | Como cliente, quiero registrarme ingresando mi documento, nombre, apellido y fecha de nacimiento, para poder crear mi cuenta y acceder a los servicios de la veterinaria. |
+| 1 | Cliente | Como cliente, quiero registrarme ingresando mi documento, nombre, apellido y correo, para poder crear mi cuenta y acceder a los servicios de la veterinaria. |
 | 2 | Cliente | Como cliente, quiero iniciar sesión con mis credenciales, para poder acceder a mis datos y citas. |
 | 3 | Cliente | Como cliente, quiero registrar la información de mi mascota (nombre, edad, tamaño y tipo de manejo), para que la veterinaria pueda brindarle la atención adecuada. |
 | 4 | Cliente | Como cliente, quiero visualizar los servicios disponibles organizados en paquetes, para poder elegir fácilmente el que necesite para mi mascota. |
