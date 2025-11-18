@@ -1,7 +1,7 @@
 
 | N° | Requerimiento Funcional | Descripción |
 |----|---------------------------|--------------|
-| **1** | **Registro de usuario** | La aplicación debe permitir que los usuarios se registren ingresando su documento, nombre, apellido y fecha de nacimiento. |
+| **1** | **Registro de usuario** | La aplicación debe permitir que los usuarios se registren ingresando su documento, nombre, apellido y correo. |
 | **2** | **Inicio de sesión** | La aplicación debe permitir a los usuarios iniciar sesión con sus credenciales registradas.|
 | **3** | **Gestión de mascotas** | La aplicación debe permitir al cliente registrar una sola mascota por reserva especificando su nombre, edad, tamaño y tipo de manejo (agresivo, tranquilo u otro). |
 | **4** | **Consulta de servicios** | La aplicación debe permitir al cliente visualizar los servicios disponibles organizados en paquetes (Paquete 1, Paquete 2, Paquete 3, vacunas y chequeo de rutina). |
